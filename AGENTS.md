@@ -10,9 +10,14 @@
 - Architecture: modular monolith, Atlas/Mongoose, Zod input validation, application-managed
   server-side sessions, R2 images, Resend email, Google Places discovery, intended Vercel
   single-origin hosting. Do not substitute React/Next.js or external authentication.
-- Current scope is only health connectivity. Add business features only when requested.
+- The implemented baseline includes health connectivity and the public homepage.
+  Add business features only when requested.
   No speculative shared packages, generic abstractions, empty future modules, Nx,
   Turborepo, Docker, Redis, or queues in this scaffold.
+- Read `docs/PROJECT_STATUS.md` for implementation progress. Update it in the
+  same change whenever a major feature or milestone is implemented. Record what
+  shipped, what was verified, and any known limitations. Keep entries focused on
+  major progress and distinguish working features from previews and planned work.
 - Keep API paths under `/api`; Angular uses relative URLs and the development proxy.
   Health must work without credentials. Server secrets never belong in frontend bundles;
   commit only safe `.env.example` files. Preserve the supplied design documents unless
